@@ -8,3 +8,4 @@ mlflow.db-journal
 dl_model.pt
 lab4/validator_params.npz
 validator_params.npz
+lab5/*.npz

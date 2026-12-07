@@ -1,0 +1,10 @@
+{
+  "data_root": "../data",
+  "subset_per_class": 1,
+  "mode": "similar",
+  "seed": 42,
+  "drift_shift": 0.0,
+  "drift_noise": 0.05,
+  "drift_label_flip": 0.0,
+  "output_path": "tests/test_out.npz"
+}
