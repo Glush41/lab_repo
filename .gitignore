@@ -7,3 +7,4 @@ mlflow.db
 mlflow.db-journal
 dl_model.pt
 lab4/validator_params.npz
+validator_params.npz
